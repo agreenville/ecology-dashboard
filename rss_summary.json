@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T23:54:08Z",
-  "source_fetched_at": "2026-12-16T23:52:19.879643Z",
-  "article_count": 375,
-  "narrative": "Today's methods literature is rich in open monitoring tools: the ct R package unifies camera-trap analysis, FloraScanner estimates plant cover from plot images with zero-shot deep learning, pamflow streamlines passive acoustic data, and another study revisits how camera-trap distance sampling treats multiple animals. Community and biogeography papers draw on long records and islands, including 74 years of small mammal trapping in Algonquin, habitat amount versus fragmentation in Brazil's Atlantic Forest, and beta diversity of butterflies on land-bridge islands. In trophic ecology, plant–aphid–ant network roles responded distinctly to island area and isolation, while isotopic niche packing appears to help Jamaican cave bats coexist. For conservation practice, a New South Wales program tests expert predictions against five years of observed outcomes. Fire and climate remain prominent, with pan-boreal forest age mapping and work on populations at species' trailing range edges.",
+  "generated_at": "2026-12-17T21:35:12Z",
+  "source_fetched_at": "2026-12-17T21:32:55.411767Z",
+  "article_count": 379,
+  "narrative": "This period's literature spans disturbance, movement and conservation planning. Fire work includes wolves balancing risk and benefit around active wildfire fronts and the five-year recovery of coastal wetland vegetation after Australia's Black Summer fires. In movement ecology, continent-wide telemetry confirmed that European wildcats favour forest–grassland mosaics with much suitable habitat outside protected areas, while Alpine ibex relied on microhabitat choice to cope with heat and rain. Climate-focused studies examined torpor in hazel dormice under future scenarios, and community studies found that habitat amount, not fragmentation per se, decouples taxonomic and functional diversity in Atlantic Forest small mammals. In invasion biology, newly arriving alien species can suppress established invaders, and a global analysis showed later-described species are more range-restricted and threatened. Eddy-covariance work found stronger photosynthetic light acclimation under diffuse radiation, and mycorrhizal type shaped belowground carbon dynamics, while new imaging and deep-learning tools continue to expand methods for biodiversity monitoring.",
   "muted_default": [
     "disease",
     "soil",
@@ -17,7 +17,7 @@
       "active": true,
       "muted": false,
       "order": 1,
-      "count": 12,
+      "count": 11,
       "articles": [
         {
           "title": "Playing with fire: Wolf response to active wildfires, fire fronts and smoke",
@@ -32,7 +32,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Wolves balance risks and benefits when responding to active wildfires, fire fronts and smoke, with implications for predator–prey dynamics."
+          "digest": "Collared wolves adjusted movement to balance risk and benefit around active wildfire fronts and smoke, with implications for predator–prey dynamics in fire-prone regions."
         },
         {
           "title": "Variable Effects and Recovery of Coastal Wetland Vegetation in the First Five Years Following ‘Black Summer’ Fires",
@@ -42,12 +42,12 @@
           "pub": "2026-11-22",
           "score": 8,
           "primary_theme": "fire",
-          "secondary_theme": "conservation",
+          "secondary_theme": "population",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "uses",
-          "digest": "Field surveys and remote sensing show fire impacts and recovery varied markedly among New South Wales coastal wetland vegetation types after ‘Black Summer’."
+          "digest": "Coastal wetland vegetation showed variable impacts and recovery over five years after Australia's Black Summer fires."
         },
         {
           "title": "Pan‐boreal mapping of forest age and implications for conservation",
@@ -61,23 +61,8 @@
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
-          "methods_tier": "introduce",
-          "digest": "Integrates multisource data to map forest age across the boreal biome, where wildfire and logging shape age structure."
-        },
-        {
-          "title": "When Dormancy Meets Fire: Zooplankton Egg Bank Response to Controlled Burns Across Wetland Types",
-          "journal": "Ecosystems",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10021-026-01116-5",
-          "pub": "2026-12-11",
-          "score": 7,
-          "primary_theme": "fire",
-          "secondary_theme": "community",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
+          "methods_tier": "uses",
+          "digest": "Pan-boreal maps of forest age show how wildfire and logging shape stand structure, with implications for carbon and conservation planning."
         },
         {
           "title": "Fire Proneness Shapes Flammability Differences Between Native and Non‐Native Plant Species",
@@ -95,21 +80,6 @@
           "digest": null
         },
         {
-          "title": "How fire mosaics influence landscape connectivity and genetic diversity of two Australian bat species",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02499-5",
-          "pub": "2026-11-20",
-          "score": 6,
-          "primary_theme": "fire",
-          "secondary_theme": "evolution",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Soil Microbial Community Patterns after a Large Forest Fire in Temperate Central Europe",
           "journal": "Ecosystems",
           "publisher": "Springer",
@@ -117,7 +87,7 @@
           "pub": "2026-10-19",
           "score": 6,
           "primary_theme": "fire",
-          "secondary_theme": null,
+          "secondary_theme": "biogeography",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -140,36 +110,6 @@
           "digest": null
         },
         {
-          "title": "Climate, Fire, and Human Drivers of Sphagnum Bog Development Since the Last Glacial Maximum in the Central Appalachian Highlands",
-          "journal": "Ecosystems",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10021-026-01110-x",
-          "pub": "2026-12-10",
-          "score": 4,
-          "primary_theme": "fire",
-          "secondary_theme": "climate",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Burned habitats facilitate predation and lead to long‐term reductions in prey success",
-          "journal": "Journal of Animal Ecology",
-          "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70370?af=R",
-          "pub": "Tue, 01 Dec 2026 20:20:16 -0800",
-          "score": 3,
-          "primary_theme": "fire",
-          "secondary_theme": "movement",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Interactive effects of forest thinning, wildfire, and drought: ECOSTRESS land surface temperature changes in varying vegetation types",
           "journal": "Landscape Ecology",
           "publisher": "Springer",
@@ -179,6 +119,36 @@
           "primary_theme": "fire",
           "secondary_theme": "climate",
           "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "When Dormancy Meets Fire: Zooplankton Egg Bank Response to Controlled Burns Across Wetland Types",
+          "journal": "Ecosystems",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10021-026-01116-5",
+          "pub": "2026-12-11",
+          "score": 3,
+          "primary_theme": "fire",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Climate, Fire, and Human Drivers of Sphagnum Bog Development Since the Last Glacial Maximum in the Central Appalachian Highlands",
+          "journal": "Ecosystems",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10021-026-01110-x",
+          "pub": "2026-12-10",
+          "score": 3,
+          "primary_theme": "fire",
+          "secondary_theme": null,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -198,6 +168,21 @@
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
+        },
+        {
+          "title": "Compound Disturbances Are a Rising Threat to U.S. Forests",
+          "journal": "Global Change Biology",
+          "publisher": "Wiley",
+          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71251?af=R",
+          "pub": "Wed, 16 Dec 2026 06:47:07 -0800",
+          "score": 2,
+          "primary_theme": "fire",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         }
       ]
     },
@@ -208,8 +193,23 @@
       "active": true,
       "muted": false,
       "order": 2,
-      "count": 66,
+      "count": 70,
       "articles": [
+        {
+          "title": "Climate-driven dynamics of torpor in hazel dormice (Muscardinus avellanarius): implications under future climate scenarios",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-05998-z",
+          "pub": "2026-11-25",
+          "score": 12,
+          "primary_theme": "climate",
+          "secondary_theme": "community",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 4,
+          "methods_tier": "none",
+          "digest": "Hazel dormice's torpor use is driven by climate, with projections examined under future climate scenarios."
+        },
         {
           "title": "Relative contributions of climatic and biogeographic processes in governing density and multi‐scale distributional patterns across a trailing‐edge mainland",
           "journal": "Oikos",
@@ -223,22 +223,7 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Examines how climate and biogeographic processes govern density and distribution of populations along a species' trailing range edge."
-        },
-        {
-          "title": "Climate-driven dynamics of torpor in hazel dormice (Muscardinus avellanarius): implications under future climate scenarios",
-          "journal": "Oecologia",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-05998-z",
-          "pub": "2026-11-25",
-          "score": 11,
-          "primary_theme": "climate",
-          "secondary_theme": "community",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 4,
-          "methods_tier": "none",
-          "digest": "Models how torpor use by hazel dormice in Great Britain might change by 2080 under future climate scenarios."
+          "digest": "Climatic and biogeographic processes are compared for their contributions to density and multi-scale distribution patterns along latitudinal gradients."
         },
         {
           "title": "Climate warming shifts marine connectivity towards greater local retention and compartmentalisation",
@@ -253,7 +238,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Integrated modelling indicates climate warming shifts marine connectivity towards greater local retention and compartmentalisation."
+          "digest": "Climate warming shifts ocean connectivity towards greater local retention and more compartmentalised populations, affecting persistence and adaptive capacity."
         },
         {
           "title": "Assessing the Potential of Marine Protected Areas to Mitigate Climate Change Impacts in the Mediterranean Sea",
@@ -346,6 +331,21 @@
           "digest": null
         },
         {
+          "title": "Climate‐Driven Ecological Disruption Propagates Human‐Caused Mortality Risk in Marine Mammals",
+          "journal": "Global Change Biology",
+          "publisher": "Wiley",
+          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71252?af=R",
+          "pub": "Wed, 16 Dec 2026 05:16:00 -0800",
+          "score": 6,
+          "primary_theme": "climate",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 2,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Attributing Extreme Forest Drought Stress to Climate Change and Effects of Converting Forests in Germany",
           "journal": "Global Change Biology",
           "publisher": "Wiley",
@@ -354,21 +354,6 @@
           "score": 6,
           "primary_theme": "climate",
           "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Distributional Shifts Change the Biodiversity–Ecosystem Stability Relationship Under Climate Change",
-          "journal": "Global Change Biology",
-          "publisher": "Wiley",
-          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71211?af=R",
-          "pub": "Sun, 06 Dec 2026 22:37:10 -0800",
-          "score": 6,
-          "primary_theme": "climate",
-          "secondary_theme": "community",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -496,21 +481,6 @@
           "digest": null
         },
         {
-          "title": "Persistent drought history in poplar cambium: recurrent CG methylation sites as candidate transannual marks across shoot regeneration",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71786?af=R",
-          "pub": "Tue, 08 Dec 2026 00:00:00 -0800",
-          "score": 6,
-          "primary_theme": "climate",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Climate‐driven plasticity in plant‐herbivore interactions: Warming and snowmelt timing shape sub‐alpine plant resistance",
           "journal": "Ecology",
           "publisher": "ESA/Wiley",
@@ -541,6 +511,51 @@
           "digest": null
         },
         {
+          "title": "Drivers of Spatial Change in Seagrass Carbon Stock Amid Shifting Species Dominance",
+          "journal": "Ecosystems",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10021-026-01118-3",
+          "pub": "2026-10-27",
+          "score": 6,
+          "primary_theme": "climate",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Poleward redistribution of coastal harmful algal blooms in the Northern Hemisphere",
+          "journal": "Nature Ecology and Evolution",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41559-026-03255-3",
+          "pub": "2026-12-15",
+          "score": 6,
+          "primary_theme": "climate",
+          "secondary_theme": "methods",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "uses",
+          "digest": null
+        },
+        {
+          "title": "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature",
+          "journal": "Nature Ecology and Evolution",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41559-026-03241-9",
+          "pub": "2026-12-11",
+          "score": 6,
+          "primary_theme": "climate",
+          "secondary_theme": "community",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 2,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Water and starch modulate interspecific variation in spring phenology of Picea species: Insights from a common garden experiment",
           "journal": "Functional Ecology",
           "publisher": "Wiley",
@@ -549,6 +564,21 @@
           "score": 5,
           "primary_theme": "climate",
           "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Local Adaptation in Thermal Tolerance and Fine‐Scale Climate Data Reshape Projections of Species Vulnerability to Climate Warming",
+          "journal": "Global Change Biology",
+          "publisher": "Wiley",
+          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71248?af=R",
+          "pub": "Wed, 16 Dec 2026 04:56:11 -0800",
+          "score": 4,
+          "primary_theme": "climate",
+          "secondary_theme": "evolution",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -616,36 +646,6 @@
           "digest": null
         },
         {
-          "title": "Seeking coolness and shelter: behavioural responses of a large ungulate to severe weather conditions",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02490-0",
-          "pub": "2026-11-16",
-          "score": 4,
-          "primary_theme": "climate",
-          "secondary_theme": "movement",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Regulation of nitrogen transformation in the rhizosphere soil by root exudates of Stipa breviflora under simulated precipitation",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09296-8",
-          "pub": "2026-12-15",
-          "score": 4,
-          "primary_theme": "climate",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Spatial Heterogeneity and Observation Scale May Reconcile Competing Models of Ecosystem Regime Shifts",
           "journal": "Global Change Biology",
           "publisher": "Wiley",
@@ -676,14 +676,14 @@
           "digest": null
         },
         {
-          "title": "Global Vegetation Increasingly Precedes Soil Moisture in Response to Meteorological Drought",
-          "journal": "Global Change Biology",
+          "title": "Combined negative effects of simultaneous perturbations on grassland functionality",
+          "journal": "Journal of Ecology",
           "publisher": "Wiley",
-          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71227?af=R",
-          "pub": "Mon, 07 Dec 2026 20:29:40 -0800",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70523?af=R",
+          "pub": "Wed, 16 Dec 2026 05:18:26 -0800",
           "score": 3,
           "primary_theme": "climate",
-          "secondary_theme": null,
+          "secondary_theme": "community",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -811,6 +811,21 @@
           "digest": null
         },
         {
+          "title": "Sediment physical properties outweigh climate as predictors of blue carbon storage in arid mangroves",
+          "journal": "Journal of Applied Ecology",
+          "publisher": "Wiley",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70715?af=R",
+          "pub": "Wed, 16 Dec 2026 05:30:00 -0800",
+          "score": 3,
+          "primary_theme": "climate",
+          "secondary_theme": "conservation",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Community dynamics and physical forces predict the natural stabilization potential of rubble across the Great Barrier Reef",
           "journal": "Journal of Applied Ecology",
           "publisher": "Wiley",
@@ -834,6 +849,21 @@
           "score": 3,
           "primary_theme": "climate",
           "secondary_theme": "community",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Trait‐Module Organization Underlies Divergent Functional Resistance Under Phenological Asynchrony",
+          "journal": "Diversity and Distributions",
+          "publisher": "Wiley",
+          "link": "https://onlinelibrary.wiley.com/doi/10.1111/ddi.70312?af=R",
+          "pub": "Wed, 16 Dec 2026 22:51:30 -0800",
+          "score": 3,
+          "primary_theme": "climate",
+          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -1066,36 +1096,6 @@
           "digest": null
         },
         {
-          "title": "Drivers of Spatial Change in Seagrass Carbon Stock Amid Shifting Species Dominance",
-          "journal": "Ecosystems",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10021-026-01118-3",
-          "pub": "2026-10-27",
-          "score": 3,
-          "primary_theme": "climate",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Wheat-straw biochar is associated with altered root-to-shoot ABA-NO-Ca2⁺ signaling and post-drought hydraulic recovery in wheat",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09394-7",
-          "pub": "2026-12-16",
-          "score": 3,
-          "primary_theme": "climate",
-          "secondary_theme": "conservation",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Reconstructing tree mortality predispositions using tree-ring stable isotopes",
           "journal": "Oecologia",
           "publisher": "Springer",
@@ -1119,6 +1119,21 @@
           "score": 3,
           "primary_theme": "climate",
           "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Wheat-straw biochar is associated with altered root-to-shoot ABA-NO-Ca2⁺ signaling and post-drought hydraulic recovery in wheat",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09394-7",
+          "pub": "2026-12-16",
+          "score": 3,
+          "primary_theme": "climate",
+          "secondary_theme": "conservation",
           "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -1199,6 +1214,36 @@
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
+        },
+        {
+          "title": "Epiphytic tank bromeliads increase soil microbial activity by enriching throughfall with nutrients and bacteria",
+          "journal": "Ecology",
+          "publisher": "ESA/Wiley",
+          "link": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70657?af=R",
+          "pub": "Wed, 16 Dec 2026 06:30:49 -0800",
+          "score": 1,
+          "primary_theme": "climate",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Variations and influential factors of the seed oxygen isotope ratios across 42 forest plant species",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-06007-z",
+          "pub": "2026-11-11",
+          "score": 1,
+          "primary_theme": "climate",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         }
       ]
     },
@@ -1209,8 +1254,53 @@
       "active": true,
       "muted": false,
       "order": 3,
-      "count": 14,
+      "count": 18,
       "articles": [
+        {
+          "title": "Multi-scale modeling of continent-wide tracking data confirms the importance of landscape mosaics for the European wildcat",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02481-1",
+          "pub": "2026-11-07",
+          "score": 6,
+          "primary_theme": "movement",
+          "secondary_theme": "landscape",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "Continent-wide telemetry of 200 European wildcats shows selection for forest–grassland mosaics, with over half of suitable habitat outside protected areas."
+        },
+        {
+          "title": "Sex- and age- specific spatial responses to predation risk in a large herbivore",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-06021-1",
+          "pub": "2026-12-03",
+          "score": 6,
+          "primary_theme": "movement",
+          "secondary_theme": "behaviour",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "Sex- and age-specific spatial responses to predation risk reveal non-consumptive effects on a large herbivore."
+        },
+        {
+          "title": "Habitat selection differs between social and solitary foraging in a wide-ranging seabird",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-06016-y",
+          "pub": "2026-11-20",
+          "score": 6,
+          "primary_theme": "movement",
+          "secondary_theme": "behaviour",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "Seabird habitat selection differs between social and solitary foraging, reflecting combined environmental and social cues in prey detection."
+        },
         {
           "title": "Beneath the Surface: Approaches to Represent Biological Processes and Responses to Disturbance in Marine Mammal Models",
           "journal": "Global Change Biology",
@@ -1224,7 +1314,7 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Synthesis of 238 process-based models of 98 mammal species at sea finds narrow process and taxonomic coverage of disturbance responses."
+          "digest": null
         },
         {
           "title": "Mammals consuming alien coffee fruits may disperse seeds of co-fruiting native species in abandoned agroforests of the Western Ghats, India",
@@ -1234,12 +1324,12 @@
           "pub": "2026-12-11",
           "score": 5,
           "primary_theme": "movement",
-          "secondary_theme": null,
+          "secondary_theme": "population",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Tests whether mammals eating alien robusta coffee also disperse seeds of co-fruiting native plants in abandoned Western Ghats agroforests."
+          "digest": null
         },
         {
           "title": "Land cover selection of resident and dispersing hen harriers",
@@ -1254,7 +1344,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Telemetry and hidden Markov models show hen harrier habitat selection varies with behavioural state, informing planned translocations."
+          "digest": null
         },
         {
           "title": "Connectivity paths on the move: A method to map the spatial reconfiguration of dispersal networks",
@@ -1362,18 +1452,33 @@
           "digest": null
         },
         {
-          "title": "Habitat selection differs between social and solitary foraging in a wide-ranging seabird",
-          "journal": "Oecologia",
+          "title": "Forest landscapes determine their pests: jack pine budworm spatial dynamics under host scarcity",
+          "journal": "Landscape Ecology",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-06016-y",
-          "pub": "2026-11-20",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02485-x",
+          "pub": "2026-11-03",
           "score": 3,
           "primary_theme": "movement",
-          "secondary_theme": null,
+          "secondary_theme": "behaviour",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Dieback Disease Increases Short-Term Spatial Heterogeneity and Litterfall Inputs in Forests Dominated by a Long-Lived Foundation Species",
+          "journal": "Ecosystems",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10021-026-01113-8",
+          "pub": "2026-10-08",
+          "score": 3,
+          "primary_theme": "movement",
+          "secondary_theme": "flux",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "uses",
           "digest": null
         },
         {
@@ -1430,7 +1535,7 @@
       "active": true,
       "muted": false,
       "order": 4,
-      "count": 15,
+      "count": 14,
       "articles": [
         {
           "title": "Spatial signature of resource distribution is mediated by consumer body size and habitat preference",
@@ -1445,7 +1550,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Tests how consumer body size and habitat preference mediate the spatial signature of resources across landscapes."
+          "digest": "Consumer body size and habitat preference mediate how animals imprint resource distribution onto landscapes through feeding, excretion and movement."
         },
         {
           "title": "Pollinator phenotypic integration is associated with divergent pollen‐retention patterns in butterflies and hawkmoths",
@@ -1460,7 +1565,22 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Relates pollinator phenotypic integration in butterflies and hawkmoths to pollen-retention patterns across 77 plant species interactions."
+          "digest": "Pollinator trait integration is linked to divergent pollen-retention patterns in butterflies and hawkmoths."
+        },
+        {
+          "title": "Seeking coolness and shelter: behavioural responses of a large ungulate to severe weather conditions",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02490-0",
+          "pub": "2026-11-16",
+          "score": 6,
+          "primary_theme": "behaviour",
+          "secondary_theme": "climate",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "Alpine ibex rely on microhabitats and behavioural plasticity to cope with heat and rain, trading off thermoregulation against foraging."
         },
         {
           "title": "Parasite infection linked to reduced foraging, increased aggression, and altered space use in marine herbivores",
@@ -1475,7 +1595,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Black Spot Syndrome parasite infection is linked to reduced foraging, more aggression and altered space use in herbivorous reef fish."
+          "digest": null
         },
         {
           "title": "Predator avoidance behaviour in green tortoise beetles depends on environment and shield ontogeny, but varies over time and space",
@@ -1553,21 +1673,6 @@
           "digest": null
         },
         {
-          "title": "Forest landscapes determine their pests: jack pine budworm spatial dynamics under host scarcity",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02485-x",
-          "pub": "2026-11-03",
-          "score": 3,
-          "primary_theme": "behaviour",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "UV-absorbing white attracts more non-syrphid flower-visiting flies than UV-reflecting white",
           "journal": "Oecologia",
           "publisher": "Springer",
@@ -1576,21 +1681,6 @@
           "score": 3,
           "primary_theme": "behaviour",
           "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Sex- and age- specific spatial responses to predation risk in a large herbivore",
-          "journal": "Oecologia",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-06021-1",
-          "pub": "2026-12-03",
-          "score": 3,
-          "primary_theme": "behaviour",
-          "secondary_theme": "population",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -1643,15 +1733,15 @@
           "digest": null
         },
         {
-          "title": "Interplay between calcium waves and reactive oxygen species accumulation in rapid systemic stomatal responses to wounding",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71799?af=R",
-          "pub": "Mon, 07 Dec 2026 19:48:44 -0800",
+          "title": "Microorganisms as architects of deceptive floral signalling and pollinator attraction",
+          "journal": "Nature Ecology and Evolution",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41559-026-03256-2",
+          "pub": "2026-12-16",
           "score": 1,
           "primary_theme": "behaviour",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -1681,7 +1771,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Similar leopard densities arose from contrasting survival, recruitment and turnover, showing vital rates matter for management."
+          "digest": "Leopard populations with similar densities arose from contrasting survival, recruitment and turnover across a heterogeneous landscape."
         },
         {
           "title": "Integrating landscape connectivity modelling and multi-criteria decision-making for release site selection in European wildcat reintroduction",
@@ -1696,7 +1786,7 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Circuit connectivity and multi-criteria analysis rank West Wales as the most favourable region for European wildcat release."
+          "digest": "Circuit-based connectivity modelling combined with multi-criteria decision-making identifies West Wales as the most favourable release area for European wildcats."
         },
         {
           "title": "Root economics traits relate to species abundance in grassland communities across nutrient environments",
@@ -1711,7 +1801,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Co-occurring grassland species occupy distinct root economics space, with root traits linked to relative abundance across nutrient environments."
+          "digest": "Root economics traits relate to species abundance in grassland communities across nutrient environments."
         },
         {
           "title": "When does sampling uncertainty matter in matrix population models? Evidence from published projection matrices",
@@ -1842,7 +1932,7 @@
       "active": true,
       "muted": false,
       "order": 6,
-      "count": 4,
+      "count": 5,
       "articles": [
         {
           "title": "Human hunters—still poorly understood—likely cannot mimic the roles of disappearing top predators",
@@ -1857,7 +1947,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Research highlight argues human hunters likely cannot replace the ecological roles of declining top predators, and need more study."
+          "digest": "A commentary argues human hunters are poorly understood and likely cannot replicate the ecological roles of disappearing top predators."
         },
         {
           "title": "Distinct responses of species structural roles in multi‐trophic interactions to island area and isolation",
@@ -1872,7 +1962,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Plant–aphid–ant networks on 18 land-bridge islands show species' structural roles respond distinctly to island area and isolation."
+          "digest": "Species' structural roles in multi-trophic interaction networks respond differently to island area and isolation."
         },
         {
           "title": "Niche occupancy of Jamaican bat caves: Diversity increases isotopic niche packing",
@@ -1887,7 +1977,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Jamaican cave bats suggest isotopic niche packing is a likely mechanism of coexistence at more diverse sites."
+          "digest": "Isotopic niche packing is the likely mechanism by which diverse bat species coexist in Jamaican caves."
         },
         {
           "title": "From morsels to masses: scavenging responses to mass mortality events",
@@ -1903,6 +1993,21 @@
           "booster_points": 2,
           "methods_tier": "none",
           "digest": null
+        },
+        {
+          "title": "Stage-dependent variation in soil organic carbon content under herbaceous encroachment in alpine tundra is associated with micro-food web reorganization",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09368-9",
+          "pub": "2026-12-17",
+          "score": 3,
+          "primary_theme": "trophic",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         }
       ]
     },
@@ -1913,7 +2018,7 @@
       "active": true,
       "muted": false,
       "order": 7,
-      "count": 3,
+      "count": 4,
       "articles": [
         {
           "title": "A novel strategy for evading plant chemical defenses in gall-inducing insects of Cystiphora spp",
@@ -1928,7 +2033,22 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Describes a novel strategy by which Cystiphora gall-inducing insects evade plant chemical defences."
+          "digest": "Gall-inducing Cystiphora insects use a novel strategy to evade plant chemical defences."
+        },
+        {
+          "title": "A comprehensive epidermal map from a poplar single‐cell shoot atlas reveals new trichome‐specific genes",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71791?af=R",
+          "pub": "Wed, 16 Dec 2026 03:30:35 -0800",
+          "score": 1,
+          "primary_theme": "herbivory",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "A single-cell poplar shoot atlas yields an epidermal map and reveals new trichome-specific genes."
         },
         {
           "title": "Terp‐SNIFF: a scalable sequence‐to‐function terpene synthase analysis platform demonstrated in Humulus lupulus",
@@ -1943,7 +2063,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Terp-SNIFF offers a scalable sequence-to-function platform for characterising terpene synthases, demonstrated in hops."
+          "digest": "Terp-SNIFF is a scalable sequence-to-function platform for analysing terpene synthases, demonstrated in hops."
         },
         {
           "title": "From prey to provider: Planthopper honeydew drives prolonged foraging and temporal niche expansion in Malagasy geckos",
@@ -1958,7 +2078,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Planthopper honeydew drives prolonged foraging and temporal niche expansion in Malagasy geckos."
+          "digest": null
         }
       ]
     },
@@ -1969,7 +2089,7 @@
       "active": true,
       "muted": false,
       "order": 8,
-      "count": 10,
+      "count": 17,
       "articles": [
         {
           "title": "Mycorrhizal symbiosis could influence community assembly and strengthen positive diversity–biomass relationships in grasslands of southern China",
@@ -1984,7 +2104,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Mycorrhizal composition may influence community assembly and strengthen diversity–biomass relationships in southern Chinese grasslands."
+          "digest": "Mycorrhizal composition may shape community assembly and strengthen positive diversity–biomass relationships in grasslands."
         },
         {
           "title": "Radiocarbon Evidence That Tree Mycorrhizal Type Modulates Mean Soil Carbon Age Across Depths but Not Organic Matter Fractions",
@@ -1999,7 +2119,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Radiocarbon shows ectomycorrhizal stands hold younger surface but older deep carbon than arbuscular stands, independent of organic matter fraction."
+          "digest": "Radiocarbon shows ectomycorrhizal-dominated forests differ from arbuscular mycorrhizal ones in mean belowground carbon age across depths."
         },
         {
           "title": "Nitrogen stimulation of soil carbon content differs between two types of mycorrhizal‐dominated ecosystems",
@@ -2014,7 +2134,22 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Synthesis of 315 nitrogen addition studies compares carbon responses in arbuscular versus ectomycorrhizal dominated ecosystems."
+          "digest": "Nitrogen enrichment affects belowground carbon differently in arbuscular versus ectomycorrhizal-dominated ecosystems."
+        },
+        {
+          "title": "Arbuscular mycorrhizal symbiosis reduces root-knot nematode infection and alters leaf and root volatile organic compounds in tomato",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09433-3",
+          "pub": "2026-12-17",
+          "score": 9,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         },
         {
           "title": "Climate Dependence of Plant‐AM Fungal Coupling and Diversity‐Function Relationships in Grasslands",
@@ -2062,6 +2197,21 @@
           "digest": null
         },
         {
+          "title": "Fungal endophyte symbiosis enhances growth in Vitis vinifera by improving photosynthetic pigments, nitrogen metabolism, and phytohormones",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09252-6",
+          "pub": "2026-12-17",
+          "score": 6,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Macrofungal Fruiting Community Homogenization Within the Boreal and Toward the Continental Region",
           "journal": "Global Ecology and Biogeography",
           "publisher": "Wiley",
@@ -2092,6 +2242,21 @@
           "digest": null
         },
         {
+          "title": "First report of Endogonomycetes endophytes in rice roots from paddy fields",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09405-7",
+          "pub": "2026-12-17",
+          "score": 3,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Root‐associated Nocardioides modulates heterosis during early maize root development",
           "journal": "New Phytologist",
           "publisher": "Wiley",
@@ -2101,6 +2266,66 @@
           "primary_theme": "symbiosis",
           "secondary_theme": null,
           "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "From Cloud Forests to Páramos: What Shapes Moss-Associated Nitrogen Fixation?",
+          "journal": "Ecosystems",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10021-026-01124-5",
+          "pub": "2026-11-23",
+          "score": 2,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Combined application of humic acid-modified biochar, plant growth-promoting rhizobacteria, and silica nanoparticles improves saline soil and reshapes rhizosphere bacterial communities",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09468-6",
+          "pub": "2026-12-17",
+          "score": 1,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Distinct effects of welan gum and xanthan gum on bacterial wilt control are linked to their effects on rhizosphere bacterial community composition",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09472-w",
+          "pub": "2026-12-17",
+          "score": 1,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Zinc and phosphorous fertilization impacts root activity and the rhizosphere microbial community of the nickel hyperaccumulator Odontarrhena chalcidica",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09269-x",
+          "pub": "2026-12-17",
+          "score": 1,
+          "primary_theme": "symbiosis",
+          "secondary_theme": null,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -2130,7 +2355,7 @@
       "active": true,
       "muted": false,
       "order": 9,
-      "count": 17,
+      "count": 19,
       "articles": [
         {
           "title": "Novel alien species can suppress established invaders in a Phytolacca study system",
@@ -2145,7 +2370,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Greenhouse experiments show a newly arrived Phytolacca and herbivore suppressed a dominant established invader, cautioning against single-species management."
+          "digest": "In greenhouse experiments, novel alien Phytolacca species can suppress established invaders."
         },
         {
           "title": "Diel variation in invasion impacts: hemipterans supercharge ant ecosystem functions and reshape invertebrate communities",
@@ -2160,7 +2385,7 @@
           "route_reason": "keyword-score",
           "booster_points": 4,
           "methods_tier": "none",
-          "digest": "On Barrow Island, tests how a non-native scale insect and ants alter invertebrate communities and functions across day and night."
+          "digest": "Invasive hemipterans boost ant ecosystem functions and reshape invertebrate communities, with impacts varying between day and night."
         },
         {
           "title": "A reconstructed Pangea would result in lower biodiversity",
@@ -2175,7 +2400,22 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Questions the view that species introductions raise biodiversity, using a reconstructed Pangea to argue continental species are also vulnerable."
+          "digest": "A modelling study argues a reconstructed Pangea would have lower biodiversity, reflecting how invasions reshape global diversity."
+        },
+        {
+          "title": "Invasion causes consistent shifts towards acquisitive plant communities, but idiosyncratic changes in phylogenetic diversity in tropical savannas",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-05999-y",
+          "pub": "2026-12-09",
+          "score": 9,
+          "primary_theme": "invasion",
+          "secondary_theme": "community",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         },
         {
           "title": "Elevated nitrogen deposition protects an invasive plant from herbivory through altering leaf volatile‐mediated tritrophic interactions",
@@ -2186,6 +2426,21 @@
           "score": 7,
           "primary_theme": "invasion",
           "secondary_theme": "herbivory",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Host Invasion History and Propagule Pressure Shape the Prevalence Dynamics, Genetic Diversity and Structure of an Introduced Pathogen: Aleutian Mink Disease Virus",
+          "journal": "Diversity and Distributions",
+          "publisher": "Wiley",
+          "link": "https://onlinelibrary.wiley.com/doi/10.1111/ddi.70308?af=R",
+          "pub": "Wed, 16 Dec 2026 23:00:05 -0800",
+          "score": 7,
+          "primary_theme": "invasion",
+          "secondary_theme": "evolution",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -2253,6 +2508,21 @@
           "digest": null
         },
         {
+          "title": "Widespread pharmaceutical pollutant disrupts interactions between a native fish and an invasive competitor",
+          "journal": "Journal of Animal Ecology",
+          "publisher": "Wiley",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70431?af=R",
+          "pub": "Wed, 16 Dec 2026 22:58:19 -0800",
+          "score": 6,
+          "primary_theme": "invasion",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Biological Invasions and the Reconfiguration of Global Biogeographical Patterns",
           "journal": "Global Ecology and Biogeography",
           "publisher": "Wiley",
@@ -2261,21 +2531,6 @@
           "score": 6,
           "primary_theme": "invasion",
           "secondary_theme": "community",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Invasion causes consistent shifts towards acquisitive plant communities, but idiosyncratic changes in phylogenetic diversity in tropical savannas",
-          "journal": "Oecologia",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-05999-y",
-          "pub": "2026-12-09",
-          "score": 6,
-          "primary_theme": "invasion",
-          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -2396,7 +2651,7 @@
       "active": true,
       "muted": false,
       "order": 10,
-      "count": 46,
+      "count": 44,
       "articles": [
         {
           "title": "Resilience of a Canadian small mammal community to environmental change over 74 years",
@@ -2411,7 +2666,7 @@
           "route_reason": "keyword-score",
           "booster_points": 4,
           "methods_tier": "none",
-          "digest": "Uses 74 years of Algonquin trapping data to assess small mammal community resilience to environmental change."
+          "digest": "A Canadian small mammal community showed resilience to environmental change over 74 years."
         },
         {
           "title": "Noted with interest",
@@ -2426,7 +2681,7 @@
           "route_reason": "keyword-score",
           "booster_points": 6,
           "methods_tier": "none",
-          "digest": "Book review of a Habitats of the World guide covering over 70 habitats in Australia, New Guinea and the Solomons."
+          "digest": "A book review of the Habitats of the World series covering over 70 major habitats of Australia, Papua New Guinea and the Solomon Islands."
         },
         {
           "title": "Modelling the effect of temperature on species coexistence",
@@ -2441,7 +2696,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "General modelling shows pairwise coexistence peaks when temperature balances competitive asymmetry, with warming effects depending on thermal response shape."
+          "digest": "Pairwise coexistence is maximised when temperature balances competitive asymmetry, and warming effects depend on thermal response shape."
         },
         {
           "title": "Habitat amount, not fragmentation per se, decouples taxonomic and functional diversity in atlantic forest small mammals",
@@ -2456,7 +2711,7 @@
           "route_reason": "keyword-score",
           "booster_points": 4,
           "methods_tier": "none",
-          "digest": "Surveys of small mammals at 123 Atlantic Forest sites separate effects of habitat amount from fragmentation on diversity."
+          "digest": "In Atlantic Forest small mammals, habitat amount rather than fragmentation per se decouples taxonomic and functional diversity."
         },
         {
           "title": "Quantifying priority effects in community assembly experiments",
@@ -2470,6 +2725,21 @@
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Biodiversity effects on ecosystem functioning: Disentangling the roles of biomass and species' mass‐specific contributions",
+          "journal": "Journal of Ecology",
+          "publisher": "Wiley",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70528?af=R",
+          "pub": "Wed, 16 Dec 2026 06:28:34 -0800",
+          "score": 5,
+          "primary_theme": "community",
+          "secondary_theme": "planttraits",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 2,
           "methods_tier": "none",
           "digest": null
         },
@@ -2594,6 +2864,21 @@
           "digest": null
         },
         {
+          "title": "Above‐ground and below‐ground overyielding caused by opposing influences of trait‐based selection and complementarity effects",
+          "journal": "Journal of Ecology",
+          "publisher": "Wiley",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70529?af=R",
+          "pub": "Wed, 16 Dec 2026 06:52:45 -0800",
+          "score": 3,
+          "primary_theme": "community",
+          "secondary_theme": "planttraits",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
           "title": "Multiple abiotic filtering pathways reveal residual N effects on biodiversity–multifunctionality relationships",
           "journal": "Journal of Ecology",
           "publisher": "Wiley",
@@ -2684,29 +2969,14 @@
           "digest": null
         },
         {
-          "title": "Unravelling drivers of forest biodiversity: Contrasting effects of mean environmental conditions, environmental heterogeneity and landscape context",
-          "journal": "Journal of Applied Ecology",
+          "title": "Species identification apps introduce hidden detectability bias in citizen science",
+          "journal": "Journal of Animal Ecology",
           "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70666?af=R",
-          "pub": "Fri, 04 Dec 2026 20:56:19 -0800",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70416?af=R",
+          "pub": "Wed, 16 Dec 2026 21:01:54 -0800",
           "score": 3,
           "primary_theme": "community",
-          "secondary_theme": "conservation",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "The rise of Rights for Nature: Emerging opportunities and challenges for environmental governance and biodiversity renewal",
-          "journal": "Journal of Applied Ecology",
-          "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70691?af=R",
-          "pub": "Fri, 04 Dec 2026 00:28:21 -0800",
-          "score": 3,
-          "primary_theme": "community",
-          "secondary_theme": "conservation",
+          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -2969,21 +3239,6 @@
           "digest": null
         },
         {
-          "title": "Linking global biodiversity targets to regional action: synergistic conservation in the semi-arid yellow river basin, China",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02494-w",
-          "pub": "2026-11-30",
-          "score": 3,
-          "primary_theme": "community",
-          "secondary_theme": "conservation",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Structural connectivity measures predict urban bird richness better than functional connectivity measures, even after controlling for habitat amount",
           "journal": "Landscape Ecology",
           "publisher": "Springer",
@@ -2991,7 +3246,7 @@
           "pub": "2026-11-26",
           "score": 3,
           "primary_theme": "community",
-          "secondary_theme": null,
+          "secondary_theme": "urban",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -2999,11 +3254,11 @@
           "digest": null
         },
         {
-          "title": "Biodiversity and ecosystem services in changing landscapes: a biome level scenario assessment for continental Ecuador",
+          "title": "Casting the networks wide: three facets of technological organization from the late Middle Paleolithic of Kalavan-2, Armenia",
           "journal": "Landscape Ecology",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02483-z",
-          "pub": "2026-11-19",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02478-w",
+          "pub": "2026-11-25",
           "score": 3,
           "primary_theme": "community",
           "secondary_theme": null,
@@ -3021,7 +3276,7 @@
           "pub": "2026-11-14",
           "score": 3,
           "primary_theme": "community",
-          "secondary_theme": null,
+          "secondary_theme": "flux",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -3044,37 +3299,7 @@
           "digest": null
         },
         {
-          "title": "Wild bee responses to forest regrowth after timber harvests depend on species' habitat associations",
-          "journal": "Journal of Applied Ecology",
-          "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70696?af=R",
-          "pub": "Fri, 04 Dec 2026 21:22:41 -0800",
-          "score": 1,
-          "primary_theme": "community",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "‘Light’ tunes BABY BOOM in wheat",
-          "journal": "Nature Plants",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41477-026-02504-4",
-          "pub": "2026-12-11",
-          "score": 1,
-          "primary_theme": "community",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Manipulating pollination timing modulates BABY BOOM-mediated parthenogenesis in wheat",
+          "title": "Manipulating pollination timing modulates BABY BOOM -mediated parthenogenesis in wheat",
           "journal": "Nature Plants",
           "publisher": "Nature",
           "link": "https://www.nature.com/articles/s41477-026-02477-4",
@@ -3082,7 +3307,7 @@
           "score": 1,
           "primary_theme": "community",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -3112,7 +3337,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Tests how mowing and water availability affect root nitrogen reallocation during regrowth of a floodplain wetland sedge."
+          "digest": "Mowing combined with elevated water content reduces nitrogen reallocation during regrowth of a floodplain wetland sedge."
         },
         {
           "title": "Experimental insights into herbaceous community composition under grazing pressure: The role of functional strategies and transgenerational effects",
@@ -3127,7 +3352,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "In Mediterranean dehesas, acquisitive and early-flowering herbs coped better with grazing, with effects carrying across generations."
+          "digest": "Experiments in Mediterranean dehesas examine how functional strategies determine which herbaceous species persist under grazing."
         },
         {
           "title": "Elephants as imperfect gardeners: How megafauna reshape, not degrade, rainforest bird communities",
@@ -3142,18 +3367,18 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Research highlight: forest elephants cut bird richness about as much as human disturbance but better preserve functional redundancy."
+          "digest": "A research highlight on how African forest elephants reshape rather than simply degrade rainforest bird communities."
         },
         {
-          "title": "Comparative genomics and functional analysis of rhizospheric and endophytic Trichoderma underpin biocontrol efficacy in tropical tuber crops",
+          "title": "Grazing promotes the accumulation of microbial necromass carbon by enhancing potential microbial carbon use efficiency",
           "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09450-2",
-          "pub": "2026-12-15",
-          "score": 1,
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09421-7",
+          "pub": "2026-12-17",
+          "score": 3,
           "primary_theme": "grazing",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -3171,34 +3396,19 @@
       "count": 7,
       "articles": [
         {
-          "title": "Megafaunal engineering in the tropical rainforest: African forest elephants (Loxodonta cyclotis) reduce avian species richness but elevate functional diversity",
-          "journal": "Journal of Animal Ecology",
-          "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70369?af=R",
-          "pub": "Tue, 01 Dec 2026 20:20:16 -0800",
-          "score": 6,
-          "primary_theme": "landscape",
-          "secondary_theme": "population",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": "Forest elephants reduce avian species richness but raise functional diversity, with understorey insectivores closely linked to them."
-        },
-        {
-          "title": "Multi-scale modeling of continent-wide tracking data confirms the importance of landscape mosaics for the European wildcat",
+          "title": "Biodiversity and ecosystem services in changing landscapes: a biome level scenario assessment for continental Ecuador",
           "journal": "Landscape Ecology",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02481-1",
-          "pub": "2026-11-07",
-          "score": 6,
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02483-z",
+          "pub": "2026-11-19",
+          "score": 7,
           "primary_theme": "landscape",
-          "secondary_theme": "conservation",
+          "secondary_theme": "community",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Continent-wide tracking models map suitable European wildcat habitat and confirm the importance of landscape mosaics."
+          "digest": "Participatory scenario modelling shows deforestation and afforestation shift biodiversity and ecosystem service capacity differently across Ecuador's biomes."
         },
         {
           "title": "Quantifying Carbon Storage in Black Ash Wetlands Following Emerald Ash Borer and Forest Management",
@@ -3213,22 +3423,7 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Silvicultural experiment evaluates how emerald ash borer mortality and pre-emptive management affect black ash wetland carbon storage."
-        },
-        {
-          "title": "Species-specific and pairwise conditional site-use associations of forest mammals in logged landscapes",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02497-7",
-          "pub": "2026-11-29",
-          "score": 5,
-          "primary_theme": "landscape",
-          "secondary_theme": "planttraits",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 2,
-          "methods_tier": "none",
-          "digest": null
+          "digest": "Black ash wetland carbon storage is quantified following emerald ash borer invasion and forest management."
         },
         {
           "title": "Beta diversity of Arctiinae moths (Lepidoptera: Erebidae) along a recovering tropical forest gradient",
@@ -3239,6 +3434,21 @@
           "score": 4,
           "primary_theme": "landscape",
           "secondary_theme": "community",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "Beta diversity of tiger moths varies along a recovering tropical forest gradient, using Hill-number-based dissimilarity and community-weighted traits."
+        },
+        {
+          "title": "Birds rarely damage raspberries: Drivers of bird activity in horticultural landscapes",
+          "journal": "Journal of Applied Ecology",
+          "publisher": "Wiley",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70713?af=R",
+          "pub": "Wed, 16 Dec 2026 05:36:18 -0800",
+          "score": 3,
+          "primary_theme": "landscape",
+          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -3274,6 +3484,21 @@
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
+        },
+        {
+          "title": "Edge effects do not predict effects of fragmentation per se on understory forest plants",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02506-9",
+          "pub": "2026-12-17",
+          "score": 1,
+          "primary_theme": "landscape",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         }
       ]
     },
@@ -3284,8 +3509,23 @@
       "active": true,
       "muted": false,
       "order": 13,
-      "count": 4,
+      "count": 5,
       "articles": [
+        {
+          "title": "Differentiated responses of ecosystem service supply and demand to urbanization across urban–rural gradients: a case study of the Yangtze River Delta, China",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02458-0",
+          "pub": "2026-11-18",
+          "score": 8,
+          "primary_theme": "urban",
+          "secondary_theme": "conservation",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "uses",
+          "digest": "Ecosystem service supply and demand respond differently to urbanisation along urban–rural gradients in the Yangtze River Delta."
+        },
         {
           "title": "Independent Urban Colonization Events Promote General and Local Restructuring of Gut Microbiomes in a Common Waterbird",
           "journal": "Molecular Ecology",
@@ -3299,7 +3539,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Compares gut microbiomes of four urban and non-urban Eurasian coot population pairs to test urbanisation effects."
+          "digest": "Independent urban colonisation events restructure gut microbiomes of a common waterbird."
         },
         {
           "title": "Vegetation Structure and Infrastructure Act as Partially Independent Filters of Peri‐Urban Bird Community Assembly",
@@ -3314,22 +3554,7 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Western Sydney study tests whether vegetation structure and infrastructure act as separate filters on peri-urban bird assemblages."
-        },
-        {
-          "title": "Differentiated responses of ecosystem service supply and demand to urbanization across urban–rural gradients: a case study of the Yangtze River Delta, China",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02458-0",
-          "pub": "2026-11-18",
-          "score": 5,
-          "primary_theme": "urban",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": "Examines how ecosystem service supply and demand respond differently along urban–rural gradients in China’s Yangtze River Delta."
+          "digest": "Vegetation structure and infrastructure act as partially independent filters of peri-urban bird community assembly."
         },
         {
           "title": "Landscape Context and Development History Predict Stream Carbon, Nitrogen, and Phosphorus Concentrations and Ratios Across U.S. Cities",
@@ -3337,10 +3562,25 @@
           "publisher": "Springer",
           "link": "https://link.springer.com/article/10.1007/s10021-026-01103-w",
           "pub": "2026-11-30",
-          "score": 3,
+          "score": 4,
           "primary_theme": "urban",
           "secondary_theme": null,
           "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Urbanization and edge effects alter the composition and co-occurrence networks of functional genes involved in soil carbon and nitrogen cycling in karst urban remnant mountains",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09419-1",
+          "pub": "2026-12-17",
+          "score": 4,
+          "primary_theme": "urban",
+          "secondary_theme": null,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -3355,7 +3595,7 @@
       "active": true,
       "muted": false,
       "order": 14,
-      "count": 30,
+      "count": 32,
       "articles": [
         {
           "title": "Global Description Bias Leaves Later‐Described Species More Range‐Restricted and More Threatened",
@@ -3370,7 +3610,7 @@
           "route_reason": "keyword-score",
           "booster_points": 4,
           "methods_tier": "none",
-          "digest": "Global analysis shows historical description bias leaves later-described species more range-restricted and threatened."
+          "digest": "Later-described species are more range-restricted and more threatened, revealing a global description bias."
         },
         {
           "title": "Multitrophic biotic associations are linked to ecosystem multifunctionality during ecological recovery of oldfields",
@@ -3385,7 +3625,22 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Multitrophic network complexity and stability are linked to ecosystem multifunctionality during oldfield recovery."
+          "digest": "Multitrophic biotic associations are linked to ecosystem multifunctionality during ecological recovery of oldfields."
+        },
+        {
+          "title": "Return of the Ghost Cat: connectivity and gene flow simulations evaluate reintroduction feasibility for the clouded leopard (Neofelis nebulosa) in Taiwan under current and future land-use scenarios",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02502-z",
+          "pub": "2026-12-02",
+          "score": 9,
+          "primary_theme": "conservation",
+          "secondary_theme": "community",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 2,
+          "methods_tier": "none",
+          "digest": "Connectivity and gene flow simulations suggest Taiwan could support reintroduced clouded leopards, though genetic diversity declines over time."
         },
         {
           "title": "Evaluating a structured expert elicitation approach for adaptive conservation management based on lessons from five years in practice",
@@ -3400,32 +3655,32 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Compares expert-elicited predictions with five years of observed outcomes in the New South Wales Saving our Species program."
+          "digest": null
         },
         {
-          "title": "Return of the Ghost Cat: connectivity and gene flow simulations evaluate reintroduction feasibility for the clouded leopard (Neofelis nebulosa) in Taiwan under current and future land-use scenarios",
+          "title": "Linking global biodiversity targets to regional action: synergistic conservation in the semi-arid yellow river basin, China",
           "journal": "Landscape Ecology",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02502-z",
-          "pub": "2026-12-02",
-          "score": 8,
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02494-w",
+          "pub": "2026-11-30",
+          "score": 7,
           "primary_theme": "conservation",
           "secondary_theme": "community",
           "low_confidence": false,
           "route_reason": "keyword-score",
-          "booster_points": 2,
+          "booster_points": 0,
           "methods_tier": "none",
           "digest": null
         },
         {
-          "title": "Applying integrated population models to guide conservation planning: Western capercaillie in Scotland",
+          "title": "Artificial substrates: A novel management tool for overgrazed seagrass meadows",
           "journal": "Journal of Applied Ecology",
           "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70687?af=R",
-          "pub": "Tue, 15 Dec 2026 21:02:31 -0800",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70712?af=R",
+          "pub": "Wed, 16 Dec 2026 05:26:01 -0800",
           "score": 6,
           "primary_theme": "conservation",
-          "secondary_theme": null,
+          "secondary_theme": "grazing",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -3456,6 +3711,21 @@
           "score": 6,
           "primary_theme": "conservation",
           "secondary_theme": "evolution",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Global Update on the Red List of Cone Snails (Mollusca: Gastropoda: Conidae)",
+          "journal": "Diversity and Distributions",
+          "publisher": "Wiley",
+          "link": "https://onlinelibrary.wiley.com/doi/10.1111/ddi.70311?af=R",
+          "pub": "Wed, 16 Dec 2026 03:29:12 -0800",
+          "score": 6,
+          "primary_theme": "conservation",
+          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -3568,15 +3838,15 @@
           "digest": null
         },
         {
-          "title": "Planning a cost-efficient state-wide renewable energy transition that avoids harming nature",
-          "journal": "Nature Ecology and Evolution",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41559-026-03241-9",
-          "pub": "2026-12-11",
+          "title": "Divergent pathways of short-term versus long-term enclosure and reseeding effects on soil infiltration in desert steppe restoration",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09374-x",
+          "pub": "2026-12-17",
           "score": 5,
           "primary_theme": "conservation",
-          "secondary_theme": "evolution",
-          "low_confidence": false,
+          "secondary_theme": null,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
@@ -3598,18 +3868,18 @@
           "digest": null
         },
         {
-          "title": "Protecting birds in protected areas: a multi-scale analysis of forest structure and species occurrence",
-          "journal": "Landscape Ecology",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02477-x",
-          "pub": "2026-10-31",
-          "score": 4,
+          "title": "Applying integrated population models to guide conservation planning: Western capercaillie in Scotland",
+          "journal": "Journal of Applied Ecology",
+          "publisher": "Wiley",
+          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70687?af=R",
+          "pub": "Tue, 15 Dec 2026 21:02:31 -0800",
+          "score": 3,
           "primary_theme": "conservation",
           "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
-          "methods_tier": "none",
+          "methods_tier": "advance",
           "digest": null
         },
         {
@@ -3684,7 +3954,7 @@
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
-          "methods_tier": "advance",
+          "methods_tier": "introduce",
           "digest": null
         },
         {
@@ -3748,15 +4018,30 @@
           "digest": null
         },
         {
-          "title": "Actinorhizal Myrica rubra depletes rhizosphere carbon and nitrogen while enriching free-living diazotrophs in degraded karst forests",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09481-9",
-          "pub": "2026-12-16",
+          "title": "Mistaking animal tolerance of humans for a demographic endpoint",
+          "journal": "Conservation Biology",
+          "publisher": "Wiley",
+          "link": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70432?af=R",
+          "pub": "Thu, 10 Dec 2026 01:35:20 -0800",
           "score": 3,
           "primary_theme": "conservation",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Vegetation restoration favors transpiration over soil evaporation in a water-wind erosion crisscross region",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09217-9",
+          "pub": "2026-12-17",
+          "score": 3,
+          "primary_theme": "conservation",
+          "secondary_theme": null,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -3770,8 +4055,8 @@
           "pub": "2026-12-09",
           "score": 3,
           "primary_theme": "conservation",
-          "secondary_theme": "evolution",
-          "low_confidence": false,
+          "secondary_theme": null,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -3783,21 +4068,6 @@
           "publisher": "Nature",
           "link": "https://www.nature.com/articles/s41559-026-03258-0",
           "pub": "2026-12-09",
-          "score": 3,
-          "primary_theme": "conservation",
-          "secondary_theme": "evolution",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Mistaking animal tolerance of humans for a demographic endpoint",
-          "journal": "Conservation Biology",
-          "publisher": "Wiley",
-          "link": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70432?af=R",
-          "pub": "Thu, 10 Dec 2026 01:35:20 -0800",
           "score": 3,
           "primary_theme": "conservation",
           "secondary_theme": null,
@@ -3819,6 +4089,21 @@
       "count": 12,
       "articles": [
         {
+          "title": "Species-specific and pairwise conditional site-use associations of forest mammals in logged landscapes",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02497-7",
+          "pub": "2026-11-29",
+          "score": 6,
+          "primary_theme": "methods",
+          "secondary_theme": "landscape",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 2,
+          "methods_tier": "advance",
+          "digest": "Pairwise occupancy models reveal conditional associations of forest mammals with logged-area configuration and unlogged-forest connectivity that single-species models missed."
+        },
+        {
           "title": "An imaging primer for ecologists",
           "journal": "Methods in Ecology and Evolution",
           "publisher": "Wiley",
@@ -3831,7 +4116,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "advance",
-          "digest": "Primer on how image acquisition decisions introduce bias and limit reproducibility and computer vision performance in ecology."
+          "digest": "An imaging primer introduces ecologists to computational imaging, sensors and AI-driven analysis."
         },
         {
           "title": "FloraScanner: Zero‐shot species coverage estimation of vegetation plot images using deep learning",
@@ -3846,7 +4131,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "introduce",
-          "digest": "FloraScanner applies zero-shot deep learning to estimate species cover from vegetation plot images."
+          "digest": "FloraScanner uses zero-shot deep learning to estimate species cover from vegetation plot images."
         },
         {
           "title": "ct: An R package for camera trap data management and multi‐method ecological analysis",
@@ -3861,7 +4146,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "introduce",
-          "digest": "ct, an R package, unifies camera-trap data management and multi-method analysis, including density estimation for unmarked populations."
+          "digest": null
         },
         {
           "title": "Spatiotemporal dynamics in scale of effect: Multi‐scale habitat associations of three large grazers across the growing season",
@@ -3875,7 +4160,7 @@
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
-          "methods_tier": "uses",
+          "methods_tier": "advance",
           "digest": null
         },
         {
@@ -3890,7 +4175,7 @@
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
-          "methods_tier": "advance",
+          "methods_tier": "introduce",
           "digest": null
         },
         {
@@ -3906,21 +4191,6 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "introduce",
-          "digest": null
-        },
-        {
-          "title": "Poleward redistribution of coastal harmful algal blooms in the Northern Hemisphere",
-          "journal": "Nature Ecology and Evolution",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41559-026-03255-3",
-          "pub": "2026-12-15",
-          "score": 3,
-          "primary_theme": "methods",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "uses",
           "digest": null
         },
         {
@@ -4007,7 +4277,7 @@
       "active": true,
       "muted": false,
       "order": 16,
-      "count": 8,
+      "count": 7,
       "articles": [
         {
           "title": "Multidimensional β diversity reveals the interplay of dispersal limitation and ecological filtering in structuring land‐bridge island butterfly communities",
@@ -4022,7 +4292,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Butterflies on 44 Zhoushan islands reveal how dispersal limitation and ecological filtering structure multidimensional beta diversity."
+          "digest": "Multidimensional beta diversity reveals the interplay of dispersal limitation and ecological filtering in structuring land-island communities."
         },
         {
           "title": "Sequential Decline in Performance Indicators in a Cold‐Adapted Herbivore Along a Latitudinal Gradient",
@@ -4037,7 +4307,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Decades of hunter data from 30 moose populations show sequential performance declines, strongest in the south."
+          "digest": "Along a latitudinal gradient in Norwegian moose, maternal body mass declined first, followed by calf mass and reproduction."
         },
         {
           "title": "Resource Availability Expands Species Richness While Climate Filters Host‐Use Breadth: Decoupled Assembly Pathways in Parasitoid Communities",
@@ -4052,7 +4322,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Tests whether resources and climate differently shape parasitoid richness and host-use breadth along a Chinese latitudinal gradient."
+          "digest": "Resource availability expands species richness while climate filters host-use breadth, decoupling assembly pathways."
         },
         {
           "title": "Quantifying Trait‐Based and Random Assembly Processes in Island Plant Communities",
@@ -4100,21 +4370,6 @@
           "digest": null
         },
         {
-          "title": "From Cloud Forests to Páramos: What Shapes Moss-Associated Nitrogen Fixation?",
-          "journal": "Ecosystems",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10021-026-01124-5",
-          "pub": "2026-11-23",
-          "score": 1,
-          "primary_theme": "biogeography",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Partitioning the variance of species–area relation into sampling‐ versus scale‐dependent components",
           "journal": "Ecography",
           "publisher": "Wiley",
@@ -4138,7 +4393,7 @@
       "active": true,
       "muted": false,
       "order": 17,
-      "count": 8,
+      "count": 6,
       "articles": [
         {
           "title": "Carbon Flux Dynamics in Rice–Wheat Systems Across Contrasting Climatic Regimes of Northern India Based on Eddy Covariance Measurements",
@@ -4153,7 +4408,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Eddy covariance measurements examine carbon flux dynamics in rice–wheat systems across contrasting northern Indian climates."
+          "digest": "Eddy covariance measurements quantify carbon flux dynamics in rice–wheat systems across contrasting climatic regimes in northern India."
         },
         {
           "title": "Diffuse Light Promotes Photosynthetic Light Acclimation Across Global Ecosystems",
@@ -4168,7 +4423,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Global flux-tower data show photosynthetic light acclimation is consistently stronger under diffuse than direct radiation."
+          "digest": "Across global eddy-covariance sites, photosynthetic light acclimation is consistently stronger under diffuse than direct radiation."
         },
         {
           "title": "Geochemical and Biological Controls on Soil Phosphorus Availability Shift Across Forests",
@@ -4183,7 +4438,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "A 4000-km forest transect shows controls on phosphorus availability shift from geochemical to biological with latitude."
+          "digest": "Forest phosphorus availability shifts from geochemical to biological control along a 4000 km transect, with lower pools in tropical forests."
         },
         {
           "title": "Global evidence for divergent responses of structure and function in soil nitrogen‐cycling microbiomes to rhizosphere effects",
@@ -4201,60 +4456,30 @@
           "digest": null
         },
         {
-          "title": "Dieback Disease Increases Short-Term Spatial Heterogeneity and Litterfall Inputs in Forests Dominated by a Long-Lived Foundation Species",
-          "journal": "Ecosystems",
+          "title": "Year-round measurements reveal seasonal hysteresis of soil respiration in forests of the Russian Far East and improve annual carbon flux estimates",
+          "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10021-026-01113-8",
-          "pub": "2026-10-08",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09331-8",
+          "pub": "2026-12-17",
           "score": 3,
           "primary_theme": "flux",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
         },
         {
-          "title": "It Is Too Early to Discount Cloudflecks in Crop Canopy Photosynthesis",
-          "journal": "Global Change Biology",
-          "publisher": "Wiley",
-          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71232?af=R",
-          "pub": "Tue, 08 Dec 2026 00:20:41 -0800",
-          "score": 1,
-          "primary_theme": "flux",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Role of O2 reduction pathways in sustaining photosynthesis in the cyanobacterium Synechococcus elongatus PCC 7942",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71820?af=R",
-          "pub": "Mon, 07 Dec 2026 19:50:14 -0800",
-          "score": 1,
-          "primary_theme": "flux",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "CO2 Flux from Fine Woody Debris in a Northern Conifer Forest, Maine, USA",
-          "journal": "Ecosystems",
+          "title": "Trade-offs between soil carbon sequestration and nitrous oxide emissions in intensive vegetable production systems across China",
+          "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10021-026-01126-3",
-          "pub": "2026-12-14",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09414-6",
+          "pub": "2026-12-16",
           "score": 1,
           "primary_theme": "flux",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
@@ -4269,7 +4494,7 @@
       "active": true,
       "muted": false,
       "order": 18,
-      "count": 7,
+      "count": 6,
       "articles": [
         {
           "title": "Leaf and Stem Trait Axes Jointly Explain Contrasting Responses of Plant Functional Diversity Components to Long‐Term Nitrogen Addition",
@@ -4284,7 +4509,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Long-term nitrogen addition raised dominance and reduced functional redundancy in an alpine grassland, without consistently changing overall diversity."
+          "digest": "Leaf and stem trait axes jointly explain contrasting responses of functional diversity components to long-term nitrogen addition."
         },
         {
           "title": "Does flooding mediate plant trait and reproductive responses to warming in high‐latitude coastal wetlands?",
@@ -4299,7 +4524,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Two-year factorial field experiment tests whether flooding mediates trait and reproductive responses to warming in high-latitude wetlands."
+          "digest": "Flooding may mediate plant trait and reproductive responses to warming in high-latitude coastal wetlands."
         },
         {
           "title": "Trait‐Dependent Turnover Shapes Grassland Diversity Contrasting Responses to Multi‐Resource Additions",
@@ -4314,7 +4539,7 @@
           "route_reason": "keyword-score",
           "booster_points": 2,
           "methods_tier": "none",
-          "digest": "Nutrient and water additions in two grasslands test whether traits predict species colonisation, loss and contrasting diversity responses."
+          "digest": "Trait-dependent turnover shapes grassland diversity responses to multi-resource additions."
         },
         {
           "title": "Functional stoichiometry of primary producers: Elements of traits from cells to ecosystems",
@@ -4340,21 +4565,6 @@
           "score": 3,
           "primary_theme": "planttraits",
           "secondary_theme": "evolution",
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "A trait‐based framework for aquatic plant life forms: The emergent–floating–submerged (EFS) continuum",
-          "journal": "Journal of Ecology",
-          "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70510?af=R",
-          "pub": "Tue, 24 Nov 2026 22:06:46 -0800",
-          "score": 3,
-          "primary_theme": "planttraits",
-          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -4400,7 +4610,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Seven Cornus genomes inform a dual-strategy model linking genome stability and morphological innovation in angiosperms."
+          "digest": "A dual-strategy model from dogwoods links genomic stability with morphological innovation in angiosperm evolution."
         },
         {
           "title": "Local adaptation to host plants in herbivorous insects: A meta‐analysis",
@@ -4415,7 +4625,37 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Meta-analysis assesses local adaptation of herbivorous insects to host plants using home-away and local-foreign criteria."
+          "digest": "A meta-analysis examines local adaptation to host plants in herbivorous insects."
+        },
+        {
+          "title": "How fire mosaics influence landscape connectivity and genetic diversity of two Australian bat species",
+          "journal": "Landscape Ecology",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s10980-026-02499-5",
+          "pub": "2026-11-20",
+          "score": 9,
+          "primary_theme": "evolution",
+          "secondary_theme": "fire",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 2,
+          "methods_tier": "none",
+          "digest": "Fire mosaics shape gene flow and fine-scale genetic structure in two Australian microbat species with contrasting mobility."
+        },
+        {
+          "title": "The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity",
+          "journal": "Nature Plants",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41477-026-02469-4",
+          "pub": "2026-12-11",
+          "score": 9,
+          "primary_theme": "evolution",
+          "secondary_theme": "population",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         },
         {
           "title": "Contemporary Evolution Enhanced by Multiple Genomic Waves, Shuffled Admixture and Local Adaptation in Invasive Ageratina adenophora in China",
@@ -4430,7 +4670,7 @@
           "route_reason": "keyword-score",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Genomic data reconstruct invasion pathways and local adaptation of Ageratina adenophora in southwest China."
+          "digest": null
         },
         {
           "title": "Niche Conservatism of Thermal Traits Operates More Strongly at the Subspecies Than Species Level in an Alpine Mammal",
@@ -4516,6 +4756,36 @@
           "score": 7,
           "primary_theme": "evolution",
           "secondary_theme": "movement",
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Adaptation to complex environments reveals pervasive trade-offs and genetic targets with pleiotropic effects",
+          "journal": "Nature Ecology and Evolution",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41559-026-03250-8",
+          "pub": "2026-12-16",
+          "score": 7,
+          "primary_theme": "evolution",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "keyword-score",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Starship transposons are natural vectors of fungal horizontal gene transfer",
+          "journal": "Nature Ecology and Evolution",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41559-026-03253-5",
+          "pub": "2026-12-15",
+          "score": 7,
+          "primary_theme": "evolution",
+          "secondary_theme": null,
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -4658,14 +4928,14 @@
           "digest": null
         },
         {
-          "title": "Early evolution of dinosaur traits elucidated by a near-complete dinosauromorph",
-          "journal": "Nature Ecology and Evolution",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41559-026-03242-8",
-          "pub": "2026-12-16",
+          "title": "Soybean flowering repressor E1 links photoperiod to isoflavonoid biosynthesis and metabolic allocation for latitudinal adaptation",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71819?af=R",
+          "pub": "Tue, 15 Dec 2026 22:49:33 -0800",
           "score": 6,
           "primary_theme": "evolution",
-          "secondary_theme": null,
+          "secondary_theme": "flux",
           "low_confidence": false,
           "route_reason": "keyword-score",
           "booster_points": 0,
@@ -4673,27 +4943,12 @@
           "digest": null
         },
         {
-          "title": "Adaptation to complex environments reveals pervasive trade-offs and genetic targets with pleiotropic effects",
-          "journal": "Nature Ecology and Evolution",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41559-026-03250-8",
-          "pub": "2026-12-16",
-          "score": 6,
-          "primary_theme": "evolution",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity",
-          "journal": "Nature Plants",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41477-026-02469-4",
-          "pub": "2026-12-11",
-          "score": 6,
+          "title": "The evolutionary costs of isolation and connectivity: genomic vulnerability and mutation load in alpine plants",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71785?af=R",
+          "pub": "Wed, 16 Dec 2026 03:29:32 -0800",
+          "score": 5,
           "primary_theme": "evolution",
           "secondary_theme": null,
           "low_confidence": false,
@@ -4808,40 +5063,10 @@
           "digest": null
         },
         {
-          "title": "Soybean flowering repressor E1 links photoperiod to isoflavonoid biosynthesis and metabolic allocation for latitudinal adaptation",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71819?af=R",
-          "pub": "Tue, 15 Dec 2026 22:49:33 -0800",
-          "score": 3,
-          "primary_theme": "evolution",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Selecting the best‐heard flowers: intraspecific variation in floral echo performance shapes reproductive fitness in bat pollination",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71774?af=R",
-          "pub": "Wed, 09 Dec 2026 05:00:41 -0800",
-          "score": 3,
-          "primary_theme": "evolution",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Microorganisms as architects of deceptive floral signalling and pollinator attraction",
+          "title": "Early evolution of dinosaur traits elucidated by a near-complete dinosauromorph",
           "journal": "Nature Ecology and Evolution",
           "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41559-026-03256-2",
+          "link": "https://www.nature.com/articles/s41559-026-03242-8",
           "pub": "2026-12-16",
           "score": 3,
           "primary_theme": "evolution",
@@ -4881,21 +5106,6 @@
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
-        },
-        {
-          "title": "Starship transposons are natural vectors of fungal horizontal gene transfer",
-          "journal": "Nature Ecology and Evolution",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41559-026-03253-5",
-          "pub": "2026-12-15",
-          "score": 1,
-          "primary_theme": "evolution",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "keyword-score",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
         }
       ]
     },
@@ -4916,8 +5126,23 @@
       "active": true,
       "muted": false,
       "order": 21,
-      "count": 1,
+      "count": 2,
       "articles": [
+        {
+          "title": "James (Jack) Satterlee",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71849?af=R",
+          "pub": "Wed, 16 Dec 2026 16:03:04 -0800",
+          "score": 0,
+          "primary_theme": "comment",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "short-title-comment",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": "Obituary-style profile of James (Jack) Satterlee of the University of Wisconsin–Madison."
+        },
         {
           "title": "To err is scientific",
           "journal": "Nature Plants",
@@ -4927,11 +5152,11 @@
           "score": 0,
           "primary_theme": "comment",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "short-title-comment",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": "Editorial argues rising formal corrections are a healthy sign of transparent, trustworthy science."
+          "digest": "An editorial-style comment on error in science."
         }
       ]
     },
@@ -4942,7 +5167,7 @@
       "active": false,
       "muted": true,
       "order": 22,
-      "count": 10,
+      "count": 6,
       "articles": [
         {
           "title": "Epizootic Tipping Points: Environmental Viral Feedbacks Predict Amphibian Die‐Offs",
@@ -4990,21 +5215,6 @@
           "digest": null
         },
         {
-          "title": "Co-attack of pest and pathogen impact defense and phyllosphere microbial community assembly of alfalfa: evidence from a field study",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09479-3",
-          "pub": "2026-12-16",
-          "score": 3,
-          "primary_theme": "disease",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "Nonlinear parasite interactions can be obscured in empirical data: Evidence from a damselfly coinfection system",
           "journal": "Journal of Animal Ecology",
           "publisher": "Wiley",
@@ -5017,21 +5227,6 @@
           "route_reason": "muted-routing",
           "booster_points": 0,
           "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Host‐mediated filtering and interspecific associations structure strongyle parasite communities in Sable Island horses",
-          "journal": "Journal of Animal Ecology",
-          "publisher": "Wiley",
-          "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70368?af=R",
-          "pub": "Tue, 01 Dec 2026 20:20:16 -0800",
-          "score": 2,
-          "primary_theme": "disease",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "uses",
           "digest": null
         },
         {
@@ -5050,45 +5245,15 @@
           "digest": null
         },
         {
-          "title": "Continuous application of Bacillus subtilis enhances soil suppressiveness by enriching keystone taxa associated with microbial network stability",
+          "title": "Co-attack of pest and pathogen impact defense and phyllosphere microbial community assembly of alfalfa: evidence from a field study",
           "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09292-y",
-          "pub": "2026-12-15",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09479-3",
+          "pub": "2026-12-16",
           "score": 1,
           "primary_theme": "disease",
           "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Site-specific changes in soil bacterial communities and fertility associated with Vigna radiata (L.) R. Wilczek cultivation in acidic sugarcane soils",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09282-0",
-          "pub": "2026-12-15",
-          "score": 1,
-          "primary_theme": "disease",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "The polymorphic wheat stripe rust effector gene AvrYr7 evades Yr7 recognition through sequence and expression variation",
-          "journal": "Nature Plants",
-          "publisher": "Nature",
-          "link": "https://www.nature.com/articles/s41477-026-02481-8",
-          "pub": "2026-12-14",
-          "score": 1,
-          "primary_theme": "disease",
-          "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "muted-routing",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5103,83 +5268,8 @@
       "active": false,
       "muted": true,
       "order": 23,
-      "count": 18,
+      "count": 11,
       "articles": [
-        {
-          "title": "Recalcitrant Litter Inputs Enhance Soil Carbon Loss by Altering Microbial Attributes During Woody Encroachment in Subtropical Forests",
-          "journal": "Global Change Biology",
-          "publisher": "Wiley",
-          "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71228?af=R",
-          "pub": "Sun, 06 Dec 2026 22:49:45 -0800",
-          "score": 4,
-          "primary_theme": "soil",
-          "secondary_theme": "invasion",
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Trade-offs between soil carbon sequestration and nitrous oxide emissions in intensive vegetable production systems across China",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09414-6",
-          "pub": "2026-12-16",
-          "score": 4,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Crop diversification regulates soil carbon and nitrogen dynamics through complementary ecological pathways, enhancing microbial efficiency and soybean productivity in tropical no-tillage systems",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09234-8",
-          "pub": "2026-12-15",
-          "score": 4,
-          "primary_theme": "soil",
-          "secondary_theme": "planttraits",
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Microbiological properties of Technosols developing in an open-cast mining area in central Poland under alfalfa cultivation",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09305-w",
-          "pub": "2026-12-15",
-          "score": 3,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Effects of organic fertilizer substitution rates on soil quality, microbial communities, and rice yield",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09230-y",
-          "pub": "2026-12-15",
-          "score": 3,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
         {
           "title": "Beyond Caveat Emptor: Reducing Nitrous Oxide Risk in the Soil Carbon Offset Market",
           "journal": "Global Change Biology",
@@ -5226,75 +5316,15 @@
           "digest": null
         },
         {
-          "title": "Suitability of total soil organic carbon content, functional carbon fractions, and clay-to-organic carbon ratio as proxies for nitrogen availability in clay-rich soils",
+          "title": "Diversified cropping systems lead to productive resilience, crop water satisfaction, and soil carbon sequestration in a no−till system in southern Brazil",
           "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09247-3",
-          "pub": "2026-12-15",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09443-1",
+          "pub": "2026-12-17",
           "score": 2,
           "primary_theme": "soil",
           "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Stable carbon isotope composition of phytolith-occluded carbon differs between early- and late-season rice straw",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09438-y",
-          "pub": "2026-12-15",
-          "score": 2,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Reliance on atmospheric nitrogen increases along a soil salinity gradient and coordinates with ion-regulation and water-use traits in a halophytic desert legume (Halimodendron halodendron)",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09367-w",
-          "pub": "2026-12-15",
-          "score": 2,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "journal-hint",
-          "booster_points": 2,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Root functional differentiation and species identity regulate multi-element dynamics during fine root decomposition in a subtropical forest",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09356-z",
-          "pub": "2026-12-16",
-          "score": 1,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Mechanistic impacts of silicate amendments on soil re-acidification, carbon penalties, and plant productivity in subtropical paddies",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09396-5",
-          "pub": "2026-12-15",
-          "score": 1,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "muted-routing",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5316,60 +5346,90 @@
           "digest": null
         },
         {
-          "title": "Metabolite profiling reveals non-additive responses of the halophyte Suaeda salsa leaves to carbonate-induced alkaline and heat stress",
+          "title": "Improving nickel agromining with Mediterranean hyperaccumulators: the role of fertilisation and co-cropping with legumes",
           "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09440-4",
-          "pub": "2026-12-16",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09404-8",
+          "pub": "2026-12-17",
+          "score": 1,
+          "primary_theme": "soil",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "muted-routing",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "The polymorphic wheat stripe rust effector gene AvrYr7 evades Yr7 recognition through sequence and expression variation",
+          "journal": "Nature Plants",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41477-026-02481-8",
+          "pub": "2026-12-14",
+          "score": 1,
+          "primary_theme": "soil",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "muted-routing",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "‘Light’ tunes BABY BOOM in wheat",
+          "journal": "Nature Plants",
+          "publisher": "Nature",
+          "link": "https://www.nature.com/articles/s41477-026-02504-4",
+          "pub": "2026-12-11",
+          "score": 1,
+          "primary_theme": "soil",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "muted-routing",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Identification of spatial heterogeneity in groundwater ecological thresholds in arid regions and validation based on plant water-use strategies",
+          "journal": "Plant and Soil",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09444-0",
+          "pub": "2026-12-17",
           "score": 0,
           "primary_theme": "soil",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "journal-hint",
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
         },
         {
-          "title": "MAOM stoichiometry and Fe–P coupling reveal soil-mediated pathways linking climate to grassland vegetation on the Mongolian Plateau",
+          "title": "Nonlinear effects of Chimonobambusa utilis (C. utilis) expansion on soil infiltration in a high-altitude karst forest",
           "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09406-6",
-          "pub": "2026-12-16",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09306-9",
+          "pub": "2026-12-17",
           "score": 0,
           "primary_theme": "soil",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "journal-hint",
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
         },
         {
-          "title": "Effects of photovoltaic microhabitat heterogeneity on plant-soil-microbe stoichiometric characteristics and microbial nutrient limitation in an alpine grassland",
+          "title": "Biogeochemical carbon sequestration during phytolith turnover in bamboo forests",
           "journal": "Plant and Soil",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09357-y",
-          "pub": "2026-12-15",
+          "link": "https://link.springer.com/article/10.1007/s11104-026-09492-6",
+          "pub": "2026-12-17",
           "score": 0,
           "primary_theme": "soil",
           "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "journal-hint",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Contrasting N and P retention in leaf litter versus fine roots under snow exclusion in a subalpine forest",
-          "journal": "Plant and Soil",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s11104-026-09342-5",
-          "pub": "2026-12-15",
-          "score": 0,
-          "primary_theme": "soil",
-          "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "journal-hint",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5395,21 +5455,6 @@
           "score": 4,
           "primary_theme": "aquatic",
           "secondary_theme": "community",
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Legacies of despair: how do structural and biological legacies from disturbance interact to influence coral growth and survivorship?",
-          "journal": "Oecologia",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-06025-x",
-          "pub": "2026-12-16",
-          "score": 4,
-          "primary_theme": "aquatic",
-          "secondary_theme": "conservation",
           "low_confidence": false,
           "route_reason": "muted-routing",
           "booster_points": 0,
@@ -5447,26 +5492,11 @@
           "digest": null
         },
         {
-          "title": "Shallow lagoonal reefs are not proxies for forereefs in studies of tropical sponge ecology: comment on Wulff (2026)",
-          "journal": "Oecologia",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-06029-7",
-          "pub": "2026-12-16",
-          "score": 2,
-          "primary_theme": "aquatic",
-          "secondary_theme": null,
-          "low_confidence": false,
-          "route_reason": "muted-routing",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
           "title": "An R‐operated, individual‐based model for predicting the combined impacts of collision risk and habitat loss from offshore wind farms on seabird populations",
           "journal": "Journal of Applied Ecology",
           "publisher": "Wiley",
           "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70698?af=R",
-          "pub": "Tue, 08 Dec 2026 23:04:00 -0800",
+          "pub": "Tue, 08 Dec 2026 00:00:00 -0800",
           "score": 1,
           "primary_theme": "aquatic",
           "secondary_theme": null,
@@ -5535,6 +5565,36 @@
           "booster_points": 0,
           "methods_tier": "none",
           "digest": null
+        },
+        {
+          "title": "Shallow lagoonal reefs are not proxies for forereefs in studies of tropical sponge ecology: comment on Wulff (2026)",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-06029-7",
+          "pub": "2026-12-16",
+          "score": 1,
+          "primary_theme": "aquatic",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "muted-routing",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "Legacies of despair: how do structural and biological legacies from disturbance interact to influence coral growth and survivorship?",
+          "journal": "Oecologia",
+          "publisher": "Springer",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-06025-x",
+          "pub": "2026-12-16",
+          "score": 1,
+          "primary_theme": "aquatic",
+          "secondary_theme": null,
+          "low_confidence": true,
+          "route_reason": "muted-routing",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
         }
       ]
     },
@@ -5545,7 +5605,7 @@
       "active": false,
       "muted": true,
       "order": 25,
-      "count": 4,
+      "count": 5,
       "articles": [
         {
           "title": "ZmARF4 mediates auxin signaling to lignin biosynthesis via direct regulation of ZmPER64 expression",
@@ -5553,7 +5613,22 @@
           "publisher": "Wiley",
           "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71835?af=R",
           "pub": "Tue, 15 Dec 2026 21:30:14 -0800",
-          "score": 4,
+          "score": 5,
+          "primary_theme": "molecular",
+          "secondary_theme": null,
+          "low_confidence": false,
+          "route_reason": "muted-routing",
+          "booster_points": 0,
+          "methods_tier": "none",
+          "digest": null
+        },
+        {
+          "title": "The ARID‐HMG protein CsFS2 regulates cucumber fruit elongation in association with ethylene and auxin",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71838?af=R",
+          "pub": "Wed, 16 Dec 2026 19:53:42 -0800",
+          "score": 2,
           "primary_theme": "molecular",
           "secondary_theme": null,
           "low_confidence": false,
@@ -5583,7 +5658,7 @@
           "publisher": "Nature",
           "link": "https://www.nature.com/articles/s41477-026-02495-2",
           "pub": "2026-12-15",
-          "score": 1,
+          "score": 2,
           "primary_theme": "molecular",
           "secondary_theme": null,
           "low_confidence": false,
@@ -5601,7 +5676,7 @@
           "score": 1,
           "primary_theme": "molecular",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "muted-routing",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5616,7 +5691,7 @@
       "active": false,
       "muted": false,
       "order": 99,
-      "count": 20,
+      "count": 19,
       "articles": [
         {
           "title": "Animal ecology across scales: Advances, challenges and opportunities",
@@ -5679,15 +5754,15 @@
           "digest": null
         },
         {
-          "title": "Casting the networks wide: three facets of technological organization from the late Middle Paleolithic of Kalavan-2, Armenia",
-          "journal": "Landscape Ecology",
+          "title": "CO2 Flux from Fine Woody Debris in a Northern Conifer Forest, Maine, USA",
+          "journal": "Ecosystems",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s10980-026-02478-w",
-          "pub": "2026-11-25",
+          "link": "https://link.springer.com/article/10.1007/s10021-026-01126-3",
+          "pub": "2026-12-14",
           "score": 0,
           "primary_theme": "unsorted",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "unsorted",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5703,21 +5778,6 @@
           "primary_theme": "unsorted",
           "secondary_theme": null,
           "low_confidence": true,
-          "route_reason": "unsorted",
-          "booster_points": 0,
-          "methods_tier": "none",
-          "digest": null
-        },
-        {
-          "title": "Flower color locus resists introgression due to correlational selection with other floral traits in Ipomoea cordatotriloba",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71761?af=R",
-          "pub": "Wed, 09 Dec 2026 18:41:21 -0800",
-          "score": 0,
-          "primary_theme": "unsorted",
-          "secondary_theme": null,
-          "low_confidence": false,
           "route_reason": "unsorted",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5754,11 +5814,11 @@
           "digest": null
         },
         {
-          "title": "Leveraging multi‐omics to infer pathways and processes underpinning plant biology",
-          "journal": "New Phytologist",
-          "publisher": "Wiley",
-          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71805?af=R",
-          "pub": "Wed, 09 Dec 2026 18:47:21 -0800",
+          "title": "Illuminating abyssal scavenger communities in the Cook Islands (South Pacific)",
+          "journal": "Ecology",
+          "publisher": "ESA/Wiley",
+          "link": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70643?af=R",
+          "pub": "Wed, 16 Dec 2026 04:01:13 -0800",
           "score": 0,
           "primary_theme": "unsorted",
           "secondary_theme": null,
@@ -5769,11 +5829,11 @@
           "digest": null
         },
         {
-          "title": "Meat my friend? Neanderthal social complexity evidenced by differential treatment of hominin bodies and fauna at Les Pradelles (France)",
-          "journal": "Science Advances",
-          "publisher": "AAAS",
-          "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5455?af=R",
-          "pub": "2026-12-16T08:00:00Z",
+          "title": "Leveraging multi‐omics to infer pathways and processes underpinning plant biology",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71805?af=R",
+          "pub": "Wed, 09 Dec 2026 18:47:21 -0800",
           "score": 0,
           "primary_theme": "unsorted",
           "secondary_theme": null,
@@ -5874,11 +5934,11 @@
           "digest": null
         },
         {
-          "title": "The true colours of agriculture: habitat use influences toad pigmentation",
-          "journal": "Oecologia",
-          "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-06012-2",
-          "pub": "2026-12-04",
+          "title": "The New Phytologist Tansley Medal 2026 – James W. Satterlee",
+          "journal": "New Phytologist",
+          "publisher": "Wiley",
+          "link": "https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.71851?af=R",
+          "pub": "Wed, 16 Dec 2026 16:03:06 -0800",
           "score": 0,
           "primary_theme": "unsorted",
           "secondary_theme": null,
@@ -5889,15 +5949,15 @@
           "digest": null
         },
         {
-          "title": "Variations and influential factors of the seed oxygen isotope ratios across 42 forest plant species",
+          "title": "The true colours of agriculture: habitat use influences toad pigmentation",
           "journal": "Oecologia",
           "publisher": "Springer",
-          "link": "https://link.springer.com/article/10.1007/s00442-026-06007-z",
-          "pub": "2026-11-11",
+          "link": "https://link.springer.com/article/10.1007/s00442-026-06012-2",
+          "pub": "2026-12-04",
           "score": 0,
           "primary_theme": "unsorted",
           "secondary_theme": null,
-          "low_confidence": false,
+          "low_confidence": true,
           "route_reason": "unsorted",
           "booster_points": 0,
           "methods_tier": "none",
@@ -5928,16 +5988,16 @@
       "journal": "Conservation Biology",
       "tier": "introduce",
       "primary_theme": "conservation",
-      "note": "Integrated sedimentary eDNA metabarcoding framework for historical shark signals.",
+      "note": "Reconstructs historical shark signals from sedimentary eDNA archives.",
       "escapes_mute": true
     },
     {
-      "link": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70346?af=R",
-      "title": "Pan‐boreal mapping of forest age and implications for conservation",
+      "link": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70347?af=R",
+      "title": "Comparative species distribution model framework for marine conservation and its application to loggerhead turtles in the Mediterranean",
       "journal": "Conservation Biology",
       "tier": "introduce",
-      "primary_theme": "fire",
-      "note": "Framework mapping boreal forest age from disturbance change detection.",
+      "primary_theme": "conservation",
+      "note": "Comparative species distribution model framework for pelagic loggerhead turtles.",
       "escapes_mute": true
     },
     {
@@ -5946,7 +6006,16 @@
       "journal": "Ecology",
       "tier": "introduce",
       "primary_theme": "community",
-      "note": "Standardised NEON camera trap dataset release",
+      "note": "Standardised NEON camera trap dataset for forest plots.",
+      "escapes_mute": true
+    },
+    {
+      "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70456?af=R",
+      "title": "A new method to account for the detection of multiple individuals in camera traps for use in camera trap distance sampling (CTDS) applications",
+      "journal": "Methods in Ecology and Evolution",
+      "tier": "introduce",
+      "primary_theme": "methods",
+      "note": "New method accounting for multiple-individual detections in camera trap distance sampling.",
       "escapes_mute": true
     },
     {
@@ -5955,7 +6024,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "introduce",
       "primary_theme": "methods",
-      "note": "FloraScanner: zero-shot deep learning cover estimation from plot images.",
+      "note": "FloraScanner: zero-shot deep learning for vegetation plot cover estimation.",
       "escapes_mute": true
     },
     {
@@ -5964,7 +6033,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "introduce",
       "primary_theme": "methods",
-      "note": "pamflow: open-source passive acoustic monitoring workflow.",
+      "note": "pamflow: open-source workflow for passive acoustic monitoring analysis.",
       "escapes_mute": true
     },
     {
@@ -5973,7 +6042,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "introduce",
       "primary_theme": "methods",
-      "note": "ct R package for camera-trap management and analysis.",
+      "note": "ct: R package for camera trap data management and analysis.",
       "escapes_mute": true
     },
     {
@@ -5982,7 +6051,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "introduce",
       "primary_theme": "community",
-      "note": "SeaSwipe: open-set taxa counting by specialising foundation detectors.",
+      "note": "SeaSwipe: open-set taxa counting from imagery using specialised foundation detectors.",
       "escapes_mute": true
     },
     {
@@ -5991,16 +6060,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "introduce",
       "primary_theme": "population",
-      "note": "DF–ARA framework for temporal rarity from high-frequency eDNA series.",
-      "escapes_mute": true
-    },
-    {
-      "link": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70347?af=R",
-      "title": "Comparative species distribution model framework for marine conservation and its application to loggerhead turtles in the Mediterranean",
-      "journal": "Conservation Biology",
-      "tier": "advance",
-      "primary_theme": "conservation",
-      "note": "Comparative species distribution model framework tested on loggerhead turtles.",
+      "note": "Framework for temporal rarity archetypes from high-frequency eDNA time series.",
       "escapes_mute": true
     },
     {
@@ -6009,16 +6069,34 @@
       "journal": "Conservation Biology",
       "tier": "advance",
       "primary_theme": "conservation",
-      "note": "Benchmarks Horvitz–Thompson against machine learning bycatch estimators.",
+      "note": "Compares design-based and machine learning bycatch estimators under varying observer coverage.",
       "escapes_mute": true
     },
     {
-      "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70456?af=R",
-      "title": "A new method to account for the detection of multiple individuals in camera traps for use in camera trap distance sampling (CTDS) applications",
-      "journal": "Methods in Ecology and Evolution",
+      "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70424?af=R",
+      "title": "Spatiotemporal dynamics in scale of effect: Multi‐scale habitat associations of three large grazers across the growing season",
+      "journal": "Journal of Animal Ecology",
       "tier": "advance",
       "primary_theme": "methods",
-      "note": "Camera trap distance sampling: handling detections of multiple individuals.",
+      "note": "Tests scale-of-effect habitat modelling across seasons for three large grazers.",
+      "escapes_mute": true
+    },
+    {
+      "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70687?af=R",
+      "title": "Applying integrated population models to guide conservation planning: Western capercaillie in Scotland",
+      "journal": "Journal of Applied Ecology",
+      "tier": "advance",
+      "primary_theme": "conservation",
+      "note": "Integrated population models applied to guide capercaillie conservation planning.",
+      "escapes_mute": true
+    },
+    {
+      "link": "https://link.springer.com/article/10.1007/s10980-026-02497-7",
+      "title": "Species-specific and pairwise conditional site-use associations of forest mammals in logged landscapes",
+      "journal": "Landscape Ecology",
+      "tier": "advance",
+      "primary_theme": "methods",
+      "note": "Pairwise multi-species occupancy models compared with single-species models.",
       "escapes_mute": true
     },
     {
@@ -6027,7 +6105,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "advance",
       "primary_theme": "community",
-      "note": "Large-volume active-filtration transects for detecting rare marine mammal eDNA.",
+      "note": "Continuous large-volume active transect sampling improves rare vertebrate eDNA detection.",
       "escapes_mute": true
     },
     {
@@ -6036,7 +6114,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "advance",
       "primary_theme": "methods",
-      "note": "Imaging primer: acquisition choices that improve reproducibility and computer vision.",
+      "note": "Primer on imaging hardware and AI-driven analysis for ecologists.",
       "escapes_mute": true
     },
     {
@@ -6045,7 +6123,7 @@
       "journal": "Methods in Ecology and Evolution",
       "tier": "advance",
       "primary_theme": "community",
-      "note": "Evaluates whether dependence modelling changes biodiversity indicators such as LPIs.",
+      "note": "Evaluates when modelling dependence changes biodiversity indicator interpretation.",
       "escapes_mute": true
     },
     {
@@ -6054,7 +6132,7 @@
       "journal": "Molecular Ecology",
       "tier": "advance",
       "primary_theme": "population",
-      "note": "Characterises copy number and PCR bias limits on quantitative metabarcoding",
+      "note": "Assesses mitochondrial copy number and PCR bias as limits on metabarcoding quantification.",
       "escapes_mute": true
     },
     {
@@ -6063,8 +6141,17 @@
       "journal": "Molecular Ecology",
       "tier": "advance",
       "primary_theme": "community",
-      "note": "Evaluates wind effects on airborne eDNA detection using targeted qPCR",
+      "note": "Tests how wind speed limits airborne eDNA detection of plants.",
       "escapes_mute": true
+    },
+    {
+      "link": "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.70346?af=R",
+      "title": "Pan‐boreal mapping of forest age and implications for conservation",
+      "journal": "Conservation Biology",
+      "tier": "uses",
+      "primary_theme": "fire",
+      "note": "Maps boreal forest age using remote sensing.",
+      "escapes_mute": false
     },
     {
       "link": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1002/ecog.08852?af=R",
@@ -6072,7 +6159,7 @@
       "journal": "Ecography",
       "tier": "uses",
       "primary_theme": "climate",
-      "note": "Random forest and regression-tree thresholds applied to 36-year phenology record.",
+      "note": "Applies long-term phenology records to find climatic thresholds in cloud forests.",
       "escapes_mute": false
     },
     {
@@ -6081,25 +6168,25 @@
       "journal": "Ecosystems",
       "tier": "uses",
       "primary_theme": "fire",
-      "note": "Field surveys plus remote sensing to track post-fire wetland recovery",
+      "note": "Applies post-fire vegetation monitoring to wetland recovery.",
       "escapes_mute": false
     },
     {
-      "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70424?af=R",
-      "title": "Spatiotemporal dynamics in scale of effect: Multi‐scale habitat associations of three large grazers across the growing season",
-      "journal": "Journal of Animal Ecology",
+      "link": "https://link.springer.com/article/10.1007/s10021-026-01113-8",
+      "title": "Dieback Disease Increases Short-Term Spatial Heterogeneity and Litterfall Inputs in Forests Dominated by a Long-Lived Foundation Species",
+      "journal": "Ecosystems",
       "tier": "uses",
-      "primary_theme": "methods",
-      "note": "Multi-scale negative binomial GLMs testing temporal shifts in scale of effect from camera traps",
+      "primary_theme": "movement",
+      "note": "Applies litterfall monitoring to dieback effects in forests.",
       "escapes_mute": false
     },
     {
-      "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2656.70368?af=R",
-      "title": "Host‐mediated filtering and interspecific associations structure strongyle parasite communities in Sable Island horses",
-      "journal": "Journal of Animal Ecology",
+      "link": "https://link.springer.com/article/10.1007/s10980-026-02458-0",
+      "title": "Differentiated responses of ecosystem service supply and demand to urbanization across urban–rural gradients: a case study of the Yangtze River Delta, China",
+      "journal": "Landscape Ecology",
       "tier": "uses",
-      "primary_theme": "disease",
-      "note": "Nemabiome metabarcoding applied to parasite community structure in horses",
+      "primary_theme": "urban",
+      "note": "Applies random forest and SHAP to urbanisation indicators.",
       "escapes_mute": false
     },
     {
@@ -6108,7 +6195,7 @@
       "journal": "Molecular Ecology",
       "tier": "uses",
       "primary_theme": "evolution",
-      "note": "18S diet metabarcoding with ddRAD phylogeny of rodents",
+      "note": "Applies dietary niche analysis to New Guinean rodents.",
       "escapes_mute": false
     },
     {
@@ -6117,7 +6204,7 @@
       "journal": "Nature Climate Change",
       "tier": "uses",
       "primary_theme": "climate",
-      "note": "Expert elicitation plus integrated assessment model for AI emissions impacts.",
+      "note": "Uses scenario modelling to estimate artificial intelligence emission futures.",
       "escapes_mute": false
     },
     {
@@ -6125,8 +6212,8 @@
       "title": "Poleward redistribution of coastal harmful algal blooms in the Northern Hemisphere",
       "journal": "Nature Ecology and Evolution",
       "tier": "uses",
-      "primary_theme": "methods",
-      "note": "20-year satellite imagery record of harmful algal bloom distribution",
+      "primary_theme": "climate",
+      "note": "Applies global trend analysis to harmful algal bloom redistribution.",
       "escapes_mute": false
     },
     {
@@ -6135,7 +6222,7 @@
       "journal": "Oecologia",
       "tier": "uses",
       "primary_theme": "population",
-      "note": "Metabarcoding of insect dark taxa in experimental grasslands",
+      "note": "Applies diversity analysis to dark taxa in experimental grasslands.",
       "escapes_mute": false
     }
   ]
